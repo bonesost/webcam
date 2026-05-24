@@ -1,0 +1,21 @@
+#EXTM3U
+#EXTINF:-1,Bergen Danmarks plass
+https://stream1.vossaskyen.no/bt/Danmarksplass.stream/playlist.m3u8
+#EXTINF:-1,Bergen Fanaveien
+https://stream1.vossaskyen.no/bt/Fanaveien.stream/playlist.m3u8
+#EXTINF:-1,Bergen Festplassen
+https://stream1.vossaskyen.no/bt/Festplassen.stream/playlist.m3u8
+#EXTINF:-1,Bergen Nygårdstangen
+https://stream1.vossaskyen.no/bt/Nygardstangen.stream/playlist.m3u8
+#EXTINF:-1,Bergen Puddefjord Bridge
+https://stream1.vossaskyen.no/bt/Puddefjordsbroen.stream/playlist.m3u8
+#EXTINF:-1,Bergen Sotrabrua mot Sotra
+https://kamera.vegvesen.no/public/1229038_1/manifest.m3u8
+#EXTINF:-1,Bergen Torgallmenningen
+https://stream1.vossaskyen.no/bt/Torgallmenningen.stream/playlist.m3u8
+#EXTINF:-1,Bergen Ulriken
+https://stream1.vossaskyen.no/bt/Ulriken_3.stream/playlist.m3u8
+#EXTINF:-1,Finse Hotel
+https://stream1.vossaskyen.no/bt/FinseStasjon.stream/playlist.m3u8
+#EXTINF:-1,Fløyen panorama over Bergen
+https://stream1.vossaskyen.no/bt/Floyen_1.stream/playlist.m3u8
